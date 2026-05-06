@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --color-primary: #F35034;
+            --color-back: #1B1B1B;
+            --color-button: #161616;
+            --color-texte: #C0C0C0;
+            --color-bordure: #262626;
+            --color-footer: #FDFDFD;
+            --font-texte: "Inter";
+        }
+    </style>
+    <title>Portofilo</title>
+</head>
+<body class="bg-button w-full">
+    <div class="bg-button">
+        <header class="flex items-center justify-between px-[24px] pt-[23px] pb-[12px] bg-button">
+            <div>
+                <a href="#"><img src="./images/Frame 95445.svg" alt="logo"></a>
+            </div>
+            <div class="flex justify-between items-center w-full px-[16px] py-[10px] rounded-[22px] border-[1.3px] bg-back border-bordure">
+                <div class="font-texte text-primary text-[13px] font-bold">ABOUT</div>
+                <a href="#"><div class="flex flex-col space-y-[3px]">
+                    <div class="w-[16px] h-[2px] bg-white rounded-[2px]"></div>
+                    <div class="w-[16px] h-[2px] bg-white rounded-[2px]"></div>
+                    <div class="w-[16px] h-[2px] bg-white rounded-[2px]"></div>
+                </div></a>
+            </div>
+        </header>
+        <section class="flex flex-col border-2 border-bordure rounded-[9px] mx-[24px] mb-[12px] pl-[16px] bg-back">
+            <button class="flex w-[125px] h-[21px] justify-between items-center px-[11px] py-[5px] mt-[22px] mb-[15px] bg-back border-1 rounded-[14px] border-bordure">
+                <div class="bg-primary w-[7px] h-[7px] rounded-full"></div>
+                <a href="#"><div class="text-texte font-texte text-[9px] font-medium">AVAILABLE FOR JOB</div></a>
+            </button>
+            <div class="text-texte text-[16px] font-texte mr-[186px] mb-[40px]">UI/UX Designer</div>
+            <div class="flex flex-col">
+                <a href="#"><img class="rounded-full w-[70.69px] h-[70.69px] mb-[34.66px] border-4 border-bordure" src="./images/ma photo.jpeg" alt="ma photo"></a>
+                <div class="h-[91px] mb-[16px]">
+                    <h2 class="font-texte font-semibold text-[24px] mb-[10px] text-white">I’m Azambou Erika</h2>
+                    <p class="font-texte font-regular text-[16px] w-[250px] text-texte">I design digital products with great experience.</p>
+                </div>
+            </div>
+            <div class="flex gap-[7px]">
+                <button class="flex items-center justify-around bg-primary w-[84px] h-[33px] rounded-[6px] shadow-[0_0_15px_rgba(243,80,52,0.5)]">
+                    <div class="font-texte font-medium text-[11px] text-white">Hire me</div>
+                    <div class="h-[33px] w-[2px] bg-button"></div>
+                    <a href="#"><div class="text-white mr-[8px]">+</div></a>
+                </button>
+                <button class="flex items-center justify-around bg-button border-1 border-bordure w-[100px] h-[33px] mb-[22px] rounded-[6px]">
+                    <div class="font-texte font-medium text-[11px] text-texte">Copy Email</div>
+                    <div class="h-[33px] w-[2px] bg-bordure"></div>
+                    <a href="#"><div class="relative w-[15px] h-[15px]">
+                        <div class="absolute top-0 right-0 w-[11px] h-[11px] border-2 border-texte rounded-[2px] bg-button z-10"></div>
+                        <div class="absolute bottom-0 left-0 w-[11px] h-[11px] border-2 border-texte rounded-[2px] bg-button z-20 transition-transform"></div>
+                    </div></a>
+                </button>
+            </div>
+        </section>
+        <section class="flex flex-col border-2 border-bordure rounded-[9px] mx-[24px] mb-[12px] px-[20.5px] bg-back">
+            <div class="flex items-center gap-[9px] mb-[38px] mt-[22px]">
+                <div class="bg-texte w-[7px] h-[7px] rounded-full"></div>
+                <h3 class="font-texte font-medium text-[16px] text-texte">Recent Work</h3>
+            </div>
+            <div class="flex flex-col space-y-[20px] pb-[20px]">
+                <div class="flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <h3 class="font-texte font-medium text-[16px] text-primary">Product designer</h3>
+                        <h4 class="font-texte font-regular text-[15px] text-texte">2023 - Present</h4>
+                    </div>
+                    <h4 class="font-texte font-regular text-[15px] text-texte">Figma</h4>
+                </div>
+                <div class="flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <h3 class="font-texte font-medium text-[16px] text-white">UI/UX designer</h3>
+                        <h4 class="font-texte font-regular text-[15px] text-texte">2021 - 2022</h4>
+                    </div>
+                    <h4 class="font-texte font-regular text-[15px] text-texte">Google</h4>
+                </div>
+                <div class="flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <h3 class="font-texte font-medium text-[16px] text-white">Product designer</h3>
+                        <h4 class="font-texte font-regular text-[15px] text-texte">2023 - Present</h4>
+                    </div>
+                    <h4 class="font-texte font-regular text-[15px] text-texte">Figma</h4>
+                </div>
+                <div class="flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <h3 class="font-texte font-medium text-[16px] text-white">Product designer</h3>
+                        <h4 class="font-texte font-regular text-[15px] text-texte">2023 - Present</h4>
+                    </div>
+                    <h4 class="font-texte font-regular text-[15px] text-texte">Figma</h4>
+                </div>
+            </div>
+        </section>
+        <section class="flex flex-col mx-[24px]">
+            <button class="px-full py-[34px] rounded-xl text-texte font-texte text-[14px] font-medium border-2 border-transparent"
+                style="
+                    background: 
+                    radial-gradient(circle at top right, #F35034 -30%, transparent 30%) padding-box,
+                    linear-gradient(#161616, #161616) padding-box,
+                    radial-gradient(circle at top right, #E63E21, #262626 30%) border-box;
+                ">
+                View Project
+            </button>
+            <div class="flex justify-center items-center gap-[12px] my-[12px]">
+                <button class="px-[30px] py-[34px] rounded-xl text-texte text-[14px] font-texte font-medium border-2 border-transparent"
+                    style="
+                        background: 
+                        radial-gradient(circle at top right, #F35034 -30%, transparent 30%) padding-box,
+                        linear-gradient(#161616, #161616) padding-box,
+                        radial-gradient(circle at top right, #E63E21, #262626 30%) border-box;
+                    ">
+                    User Experience
+                </button>
+                <button class="px-[30px] py-[34px] rounded-xl text-texte font-texte text-[14px] font-medium border-2 border-transparent"
+                    style="
+                        background: 
+                        radial-gradient(circle at bottom left, #F35034 -30%, transparent 30%) padding-box,
+                        linear-gradient(#161616, #161616) padding-box,
+                        radial-gradient(circle at bottom left, #E63E21, #262626 30%) border-box;
+                    ">
+                    NoCode develop
+                </button>
+            </div>
+        </section>
+        <section class="flex flex-col justify-center items-center border-2 border-bordure rounded-[9px] mx-[24px] pt-[27.57px] mb-[12px] px-[20.5px] bg-back">
+            <div class="flex items-center justify-between gap-[127.54px] mb-[26px]">
+                <div class="flex flex-col">
+                    <h4 class="font-texte font-semibold text-[15px] text-white">iOS Mobile app</h4>
+                    <h5 class="font-texte font-regular text-[12px] text-texte">Product develop</h5>
+                </div>
+                <a href="#"><img src="./images/majesticons_arrow-up-line.svg" alt="fleche"></a>
+            </div>
+            <a href="#"><img class="self-center" src="./images/Mockup.svg" alt="telephone"></a>
+        </section>
+        <section class="flex flex-col justify-center items-center border-2 border-bordure rounded-[9px] mx-[24px] pt-[27.57px] mb-[12px] px-[20.5px] pb-[23px] bg-back">
+            <div class="flex items-center justify-between gap-[127.54px] mb-[26px]">
+                <div class="flex flex-col">
+                    <h4 class="font-texte font-semibold text-[15px] text-white">AI Music product</h4>
+                    <h5 class="font-texte font-regular text-[12px] text-texte">UX Case study</h5>
+                </div>
+                <a href="#"><img src="./images/majesticons_arrow-up-line.svg" alt="fleche"></a>
+            </div>
+            <div class="relative">
+                <a href="#"><img class="absolute" src="./images/Music.svg" alt="affiche"></a>
+                <a href="#"><img class="" src="./images/Background.svg" alt="affiche"></a>
+            </div>
+        </section>
+        <section class="flex flex-col justify-center items-center border-2 border-bordure rounded-[9px] mx-[24px] pt-[27.57px] mb-[12px] px-[20.5px] pb-[23px] bg-back">
+            <div class="flex items-center justify-between gap-[127.54px] mb-[26px]">
+                <div class="flex flex-col">
+                    <h4 class="font-texte font-semibold text-[15px] text-white">AI Music product</h4>
+                    <h5 class="font-texte font-regular text-[12px] text-texte">UX Case study</h5>
+                </div>
+                <a href="#"><img src="./images/majesticons_arrow-up-line.svg" alt="fleche"></a>
+            </div>
+            <div class="relative">
+                <a href="#"><img class="absolute top-5 left-5 opacity-70" src="./images/Maps.svg" alt="affiche"></a>
+                <a href="#"><img class="" src="./images/Maps.svg" alt="affiche"></a>
+            </div>
+        </section>
+        <section class="flex flex-col justify-center items-center border-2 border-bordure rounded-[9px] mx-[24px] pt-[23px] mb-[12px] px-[20.5px] pb-[23px] bg-back">
+            <button class="flex w-[125px] h-[21px] justify-between items-center px-[11px] py-[5px] mt-[22px] mb-[22.5px] bg-back border-1 rounded-[14px] border-bordure">
+                <div class="bg-primary w-[7px] h-[7px] rounded-full"></div>
+                <a href="#"><div class="text-texte font-texte text-[9px] font-medium">AVAILABLE FOR JOB</div></a>
+            </button>
+            <div class="flex justify-between gap-[37px] items-center mb-[22.5px]">
+                <a href="#"><h4 class="font-texte font-medium text-[15px] text-primary">Twitter</h4></a>
+                <a href="#"><h4 class="text-footer font-texte text-[15px] font-regular">Instagram</h4></a>
+                <a href="#"><h4 class="text-footer font-texte text-[15px] font-regular">LinkdIn</h4></a>
+            </div>
+            <h3 class="font-texte font-medium text-[16px] text-texte">Portfolio 2024</h3>
+        </section>
+    </div>
+</body>
+</html>
